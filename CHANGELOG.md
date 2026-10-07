@@ -31,7 +31,7 @@ Making a new release? Simply add the new header with the version and date undern
 
 ## Unreleased
 
-* Fixed `rojo build` allocating a filesystem watcher without `--watch`, which could fail when inotify instances were exhausted. Watcher errors now preserve the underlying I/O error.
+* Fixed `rojo build` allocating a filesystem watcher without `--watch`, which could fail when inotify instances were exhausted. Watcher errors now preserve the underlying I/O error. ([#1337])
 * LocalizationTables no longer report as changed when nothing changes. [(#1333)]
 * Fixed `rojo serve` on macOS missing file changes made while files were being deleted (for example during a `git checkout`), which left the served tree stale. ([#1345])
 
@@ -56,6 +56,7 @@ Making a new release? Simply add the new header with the version and date undern
 [#TBD]: https://github.com/rojo-rbx/rojo/pull/TBD
 [#1358]: https://github.com/rojo-rbx/rojo/pull/1358
 [#1345]: https://github.com/rojo-rbx/rojo/pull/1345
+[#1337]: https://github.com/rojo-rbx/rojo/pull/1337
 
 ## [7.7.1] (October 1st, 2026)
 
