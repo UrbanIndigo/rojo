@@ -31,6 +31,8 @@ Making a new release? Simply add the new header with the version and date undern
 
 ## Unreleased
 
+* Fixed `rojo serve` crashing when the served project folder is removed, for example during a branch switch. Rojo now logs a warning and keeps serving the last synced project; restart `rojo serve` after restoring the folder. ([#TBD])
+
 ## [7.8.0] (December 15th, 2026)
 
 * LocalizationTables no longer report as changed when nothing changes. ([#1333])
@@ -49,6 +51,7 @@ Making a new release? Simply add the new header with the version and date undern
 [#1351]: https://github.com/rojo-rbx/rojo/pull/1351
 [#1355]: https://github.com/rojo-rbx/rojo/pull/1355
 [#1381]: https://github.com/rojo-rbx/rojo/pull/1381
+[#TBD]: https://github.com/rojo-rbx/rojo/pull/TBD
 
 ## [7.7.1] (October 1st, 2026)
 
