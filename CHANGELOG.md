@@ -64,6 +64,23 @@ Making a new release? Simply add the new header with the version and date undern
 [#1351]: https://github.com/rojo-rbx/rojo/pull/1351
 [#1358]: https://github.com/rojo-rbx/rojo/pull/1358
 
+## [7.8.0] (December 15th, 2026)
+
+* LocalizationTables no longer report as changed when nothing changes. ([#1333])
+* Sounds now preloaded correctly. The warning "*ContentId: rbxassetid://203785492 failed due to: Asset type does not match requested type*" is fixed. ([#1351])
+* `rojo upload` now uses modern endpoints for uploading assets in preparation for upcoming Roblox changes. ([#1355])
+ 	Unfortunately, this means the scopes required for API keys have changed.
+    Places previously needed `universe-places:write`. Publishing a place now needs `universe:publish` for the game
+    (on a user-owned key), and --skip-publish needs `universe-places:write`. Models need `asset:write`.
+* `rojo upload` now supports kebab-case parameters, like `--api-key` rather than just `--api_key` ([#1355])
+* `rojo upload` now supports uploading with cookies again ([#1355])
+* `rojo upload` no longer requires `--universe-id` to be specified ([#1355])
+* Fixed a frequent crash caused by a directory being removed before its contents ([#1381])
+
+[7.8.0]: https://github.com/rojo-rbx/rojo/releases/tag/v7.8.0
+[#1355]: https://github.com/rojo-rbx/rojo/pull/1355
+[#1381]: https://github.com/rojo-rbx/rojo/pull/1381
+
 ## [7.7.1] (October 1st, 2026)
 
 * Fixed `$path` values that point outside the project folder failing to match `syncRule`s on Windows, which broke `rojo sourcemap` with a "could not be turned into a Roblox Instance" error. ([#1290])
